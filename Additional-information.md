@@ -1,7 +1,7 @@
 If you find LibOPF helpful, please cite the references:
 
 @Manual{LibOPF15,<br>
-  &nbsp;author =	 {J.P. Papa and A.X. Falcao and C.T.N. Suzuki},<br>
+  &nbsp;author =	 {J.P. Papa and A.X. Falcão and C.T.N. Suzuki},<br>
   &nbsp;title =	 {{LibOPF}: {A} library for the design of<br>
                    &nbsp;optimum-path forest classifiers},<br>
   &nbsp;institution = {Institute of Computing, University of Campinas},<br>
@@ -11,7 +11,7 @@ If you find LibOPF helpful, please cite the references:
 }<br>
 
 @article{PapaIJIST09,<br>
-	&nbsp;author = {J. P. Papa and A. X. Falc{\~{a}}o and Celso T. N. Suzuki},<br>
+	&nbsp;author = {J. P. Papa and A. X. Falcão and Celso T. N. Suzuki},<br>
 	&nbsp;title = {Supervised Pattern Classification based on Optimum-Path Forest},<br>
 	&nbsp;journal = {International Journal of Imaging Systems and Technology},<br>
 	&nbsp;volume = {19},<br>
@@ -22,7 +22,7 @@ If you find LibOPF helpful, please cite the references:
 }<br>
 
 @article{PapaPR12,<br>
-	&nbsp;author = {J. P. Papa and A. X. Falc{\~{a}}o and V. H. C. Albuquerque and J. M. R. S. Tavares},<br>
+	&nbsp;author = {J. P. Papa and A. X. Falcão and V. H. C. Albuquerque and J. M. R. S. Tavares},<br>
 	&nbsp;title = {Efficient supervised optimum-path forest classification for large datasets},<br>
 	&nbsp;journal = {Pattern Recognition},<br>
 	&nbsp;volume = {45},<br>
@@ -35,7 +35,7 @@ If you find LibOPF helpful, please cite the references:
 
 
 @article{RochaIJIST09,<br>
-	&nbsp;author = {L.M. Rocha and F.A.M. Cappabianco and A.X. Falcao},<br>
+	&nbsp;author = {L.M. Rocha and F.A.M. Cappabianco and A.X. Falcão},<br>
 	&nbsp;title =  {Data clustering as an optimum-path forest problem with applications in image analysis},<br>
 	&nbsp;journal = {International Journal of Imaging Systems and Technology}, <br>
 	&nbsp;publisher = {Wiley Periodicals},<br>
