@@ -31,4 +31,29 @@ evaluation and test sets.
 
 * opf_fold: This program partitions the datasets in k folds.
 
-* opf_merge: This program merges the folds, and it can be used together with 'opf_fold' program.
+* opf_merge: This program merges the folds, and it can be used together with <code>opf_fold</code> program.
+
+---
+
+##### opf_split Usage
+
+Usage: <code>opf_split \<P1\> \<P2\> \<P3\> \<P4\> \<P5\></code>
+
+P1: dataset in the OPF file format<br>
+P2: percentage of the training set size [0,1]<br>
+P3: percentage of the evaluation set size [0,1] \(leave 0 in the case of no learning\)<br>
+P4: percentage of the test set size [0,1]<br>
+P5: normalize features? 1 - Yes  0 - No<br>
+
+The sum P2 + P3 + P4 must be 1.
+
+The features are normalized with the following equation: 
+
+N_i = (F_i - M_i)/S_i, 
+
+where F_i, M_i and S_i are, respectively, the feature i, the average
+of F_i and the standard deviation of F_i in the dataset.
+
+The program splits the dataset into two new files, training.opf and
+testing.opf, when P3 = 0, and it splits the dataset into three files,
+training.opf, evaluating.opf and testing.opf, otherwise.
