@@ -17,6 +17,8 @@ evaluation and test sets.
 
 * opf_accuracy: This is a program to compute the accuracy over training and/or test set.
 
+* opf_accuracy4label: This is a program to compute the accuracy over training and/or test set for each label.
+
 ##### UNSUPERVISED OPF
 
 * opf_cluster: This is a program to compute clusters by OPF. It assigns a consecutive number starting from 1 to N for N clusters, when the training set is unlabeled. Otherwise, it propagates the true labels of the roots to the labels of the nodes in their respective trees in order to evaluate the quality of the clustering. The resulting classifier is written in classifier.opf.
@@ -131,6 +133,14 @@ Usage: <code>opf_accuracy \<P1\></code>
 P1: data set in the OPF file format
 
 The <code>opf_accuracy</code> will look for a classified file with the same name of the data set file in P1 and extension ".out" in order to compute the accuracy of that classification. It outputs a text file with the same name and extension ".acc".
+
+##### opf_accuracy4label Usage
+
+Usage: <code>opf_accuracy4label \<P1\></code>
+
+P1: data set in the OPF file format
+
+The <code>opf_accuracy4label</code> will look for a classified file with the same name of the data set file in P1 and extension ".out" in order to compute the accuracy of that classification. It outputs a text file with the same name and extension ".acc".
 
 ##### opf_cluster Usage
 
