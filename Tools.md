@@ -20,6 +20,8 @@ standard deviations.
 
 * **svm2opf:** a program to convert LibSVM files to binary OPF format.
 
+* **kmeans:** a program to find cluster centroids by kmeans clustering.
+
 ---
 
 ##### runOPF.sh Usage
@@ -93,3 +95,11 @@ Usage: <code>svm2opf \<P1\> \<P2\></code>
 
 P1: input LibSVM file name<br>
 P2: output binary OPF file name<br>
+
+##### kmeans Usage 
+
+Usage: <code>kmeans \<P1\> \<P2\> \<P3\></code>
+
+P1: input LibOPF file name<br>
+P2: number of clusters (k)<br>
+P3: output file name that will contain clusters centroids values<br>
