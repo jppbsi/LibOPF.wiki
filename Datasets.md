@@ -1,7 +1,8 @@
 In directory **LibOPF/data**, the user can find several artificial and synthetic datasets, which are 
 divided into:
 
-* Synthetic:
+**Synthetic:**
+
  * Datasets obtained from [Kuncheva]:
     * cone-torus.dat: dataset containg 400 samples distributed into 3 classes. Each
 		sample is represented by 2 features.
@@ -12,7 +13,8 @@ divided into:
     * saturn.dat: dataset containing 200 samples distributed into 2 classes. Each
 		sample is represented by 2 features.
 
-* Artificial: 
+**Artificial:** 
+
  * MPEG-7 shape dataset [MPEG-7]. The MPEG-7 shape dataset contains 1400 samples
 	distributed into 70 classes:
     * mpeg7_FOURIER.dat: Fourier shape descritor extracted from the whole dataset (126 features).
